@@ -1,0 +1,134 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#008cba;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+nav{
+background:#333;
+text-align:center;
+}
+
+nav a{
+color:white;
+padding:14px 20px;
+display:inline-block;
+text-decoration:none;
+}
+
+nav a:hover{
+background:#008cba;
+}
+
+.hero{
+background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+background-size:cover;
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+
+.hero button{
+padding:10px 20px;
+font-size:16px;
+background:#ff9800;
+border:none;
+cursor:pointer;
+}
+
+.destinations{
+padding:40px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px;
+display:inline-block;
+width:250px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+.packages{
+padding:40px;
+text-align:center;
+background:#eef7ff;
+}
+
+.package-card{
+background:white;
+width:280px;
+padding:20px;
+margin:15px;
+display:inline-block;
+box-shadow:0 0 10px rgba(0,0,0,0.15);
+border-radius:8px;
+}
+
+.package-card button{
+background:#008cba;
+color:white;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+}
+
+.package-card button:hover{
+background:#005f7a;
+}
+.contact{
+padding:40px;
+text-align:center;
+background:#f9f9f9;
+}
+
+.contact input,
+.contact textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact button{
+padding:10px 20px;
+background:#008cba;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:#005f7a;
+}
+.about{
+padding:40px;
+background:#ffffff;
+text-align:center;
+}
+
+.about p{
+width:70%;
+margin:auto;
+line-height:1.6;
+font-size:18px;
+}
+#a12{ height: 151px;
+    width: 336px;
+
+}
